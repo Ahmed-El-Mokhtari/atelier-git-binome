@@ -1,2 +1,2 @@
 # Atelier Git en binôme
-Membres :<El Mokhtari  > et <Mahla>
+Membres :El Mokhtari  et Mahla
